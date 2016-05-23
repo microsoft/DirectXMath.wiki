@@ -1,6 +1,6 @@
 This is an implementation of the legacy DirectX SDK utility header DSP math functions using DirectXMath.
 
-See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2012/05/01/xdsp-h.aspx) for more details.
+See [this blog post](https://blogs.msdn.microsoft.com/chuckw/2012/04/30/xdsp-h-digital-signal-processing-helper-functions/) for more details.
 
 # API
 All functions are in the C++ namespace ``XDSP``.
