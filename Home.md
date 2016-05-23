@@ -12,8 +12,8 @@ The DirectXMath library is all inline and uses only Visual C++ intrinsics. There
 
 #Additional content
 
-[[Extensions]] - Advanced instruction set variants for DirectXMath.
-[[SHMath]] - Spherical Harmonics math
+[[Extensions]] - Advanced instruction set variants for DirectXMath  
+[[SHMath]] - Spherical Harmonics math  
 [[XDSP]] - Digital Signal Processing helper functions
 
 # Related
