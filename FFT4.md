@@ -1,0 +1,17 @@
+Fast Fourier Transform with four samples.
+
+    void FFT4(XMVECTOR* pReal, XMVECTOR* pImaginary, const size_t uCount=1);
+
+# Parameters
+## pReal
+[in, out] Real components of the FFT. Must have as least uCount elements. 
+
+## pImaginary
+[in, out] Imaginary components of the FFT. Must have at least uCount elements. 
+
+## uCount
+[in] Number of FFT iterations. 
+
+# Remarks
+All buffer parameters must be 16-byte aligned. Audio data must be 32-bit float mono.
+
