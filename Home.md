@@ -1,0 +1,1 @@
+The DirectXMath library is documented on [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/hh437833.aspx).
