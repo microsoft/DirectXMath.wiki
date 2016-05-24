@@ -6,9 +6,9 @@ See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/03/26/introducing-d
 The DirectXMath library is documented on [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/hh437833.aspx).
 
 # Instruction set
-For x86/x64, DirectXMath makes use of SSE/SSE2 intrinsics. All x64 native CPUs are required to support SSE and SSE2. Windows 8 x86 will not install without SSE/SSE2 support.
+For x86/x64, DirectXMath makes use of SSE/SSE2 intrinsics. All x64 native CPUs are required to support SSE and SSE2. Windows 8.0 (32-bit) or later will not install without SSE/SSE2 support.
 
-For ARM, it makes use of ARMv7 ARM-NEON intrinsics. All Windows on ARM devices support ARM-NEON.
+For ARM, DirectXMath makes use of ARMv7 ARM-NEON intrinsics. All Windows on ARM devices support ARM-NEON.
 
 See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/09/11/directxmath-sse-sse2-and-arm-neon/) for full details.
 
