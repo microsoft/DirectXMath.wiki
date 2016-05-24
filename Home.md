@@ -21,5 +21,7 @@ The DirectXMath library is all inline and uses only Visual C++ intrinsics. There
 [[SHMath]] - Spherical Harmonics math  
 [[XDSP]] - Digital Signal Processing helper functions
 
+[[Resources]]
+
 # Related
 See the _DirectX Tool Kit_'s [SimpleMath](https://github.com/Microsoft/DirectXTK/wiki/SimpleMath) wrapper for DirectXMath.
