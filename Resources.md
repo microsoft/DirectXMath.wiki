@@ -44,3 +44,6 @@
 
 [SimpleMath – a simplified wrapper for DirectXMath](https://blogs.msdn.microsoft.com/shawnhar/2013/01/08/simplemath-a-simplified-wrapper-for-directxmath/)
 
+# Visual C++ Team Blog
+
+[Introducing ‘Vector Calling Convention’](https://blogs.msdn.microsoft.com/vcblog/2013/07/11/introducing-vector-calling-convention/)
