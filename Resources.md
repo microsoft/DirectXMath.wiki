@@ -28,6 +28,8 @@
 ## DirectXMath-based helpers
 [Spherical Harmonics Math](https://blogs.msdn.microsoft.com/chuckw/2012/07/28/spherical-harmonics-math/)
 
+[XDSP.H: Digital Signal Processing helper functions](https://blogs.msdn.microsoft.com/chuckw/2012/04/30/xdsp-h-digital-signal-processing-helper-functions/)
+
 ## XNAMath (aka xboxmath 2.0)
 
 [XNA Math Version 2.05: Smoothing the transition to DirectXMath](https://blogs.msdn.microsoft.com/chuckw/2012/06/22/xna-math-version-2-05-smoothing-the-transition-to-directxmath/)
