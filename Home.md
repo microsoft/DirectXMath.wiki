@@ -42,8 +42,8 @@ DirectXMath is written using standard Intel-style intrinsics, which should be po
 
 The DirectXMath library make use of two commonly implemented extensions to Standard C++:
 
-* anonymous unions & structs
-* ``#pragma once`` rather than old-style #define based guards. See [Wikipedia](https://en.m.wikipedia.org/wiki/Pragma_once)
+* **anonymous structs**. Note that the library also uses anonymous unions, but these are part of the C11 standard.
+* **#pragma once** rather than old-style #define based guards. See [Wikipedia](https://en.m.wikipedia.org/wiki/Pragma_once)
 
 > Because of these, DirectXMath is not compatible with Visual C++'s ``/Za`` switch.
 
