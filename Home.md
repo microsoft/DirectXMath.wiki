@@ -37,6 +37,16 @@ If writing client code that is intended to build with both DirectXMath 3.06+ (Wi
         #endif
     }
 
+# Language extensions
+DirectXMath is written using standard Intel-style intrinsics, which should be portable to other compilers. The ARM codepaths use ARM-style intrinsics (earlier versions of the library used Visual C++ specific ``__n64`` and ``__n128``), so these should also be portable.
+
+The DirectXMath library make use of two commonly implemented extensions to Standard C++:
+
+* anonymous unions & structs
+* ``#pragma once`` rather than old-style #define based guards. See [Wikipedia](https://en.m.wikipedia.org/wiki/Pragma_once)
+
+> Because of these, DirectXMath is not compatible with Visual C++'s ``/Za`` switch.
+
 #Additional content
 
 [[Extensions]] - Advanced instruction set variants for DirectXMath  
