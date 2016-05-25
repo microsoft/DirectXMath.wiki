@@ -45,7 +45,7 @@ The DirectXMath library make use of two commonly implemented extensions to Stand
 * **anonymous structs**, which are widely supported and are part of the C11 standard. Note that the library also uses [anonymous unions](https://en.wikipedia.org/wiki/Union_type#Anonymous_union), but these are part of the C++ and C99 standard.
 * **#pragma once** rather than old-style #define based guards, but are [widely supported](https://en.m.wikipedia.org/wiki/Pragma_once)
 
-> Because of these, DirectXMath is not compatible with Visual C++'s ``/Za`` switch.
+> Because of these, DirectXMath is not compatible with Visual C++'s ``/Za`` switch which enforces ISO C89 rules.
 
 #Additional content
 
