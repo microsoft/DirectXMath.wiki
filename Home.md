@@ -21,6 +21,10 @@ Details on moving from XNAMath to DirectXMath are covered in [MSDN: Code Migrati
 
 Moving from the legacy D3DX9/D3DX10 D3DXMath is covered in [MSDN: Working with D3DXMath](https://msdn.microsoft.com/en-us/library/windows/desktop/ff729728.aspx).
 
+# Calling convention
+
+Be sure to read the [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ee418728.aspx#Call_Conventions) details on the calling convention types which are designed to deal with the various architectures and vector calling conventions. The best way to ensure you have them correct is to attempt to build your code with x86, x64, and ARM.
+
 If writing client code that is intended to build with both DirectXMath 3.06+ (Windows 8.1 SDK / VS 2013) and DirectXMath 3.03 (Windows 8 XDK / VS 2012), the following adapter code can be used:
 
     #include <DirectXMath.h>
@@ -32,10 +36,6 @@ If writing client code that is intended to build with both DirectXMath 3.06+ (Wi
         typedef const XMMATRIX& FXMMATRIX;
         #endif
     }
-
-# Calling convention
-
-Be sure to read the [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ee418728.aspx#Call_Conventions) details on the calling convention types which are designed to deal with the various architectures and vector calling conventions. The best way to ensure you have them correct is to attempt to build your code with x86, x64, and ARM.
 
 #Additional content
 
