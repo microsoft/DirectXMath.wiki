@@ -15,6 +15,28 @@ See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/09/11/directxmath-s
 # Windows XP
 The DirectXMath library is all inline and uses only Visual C++ intrinsics. Therefore, it is compatible with all version of Windows supported by Visual C++. There's no standard configuration that will put DirectXMath in the include path when using the ``v1x0_xp`` Platform Toolset, but you can add it manually. Keep in mind there are a number of other differences when doing DirectX development for Windows XP support. See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/11/26/visual-studio-2012-update-1/).
 
+# Migrating code
+
+Details on moving from XNAMath to DirectXMath are covered in [MSDN: Code Migration from the XNA Math Library](https://msdn.microsoft.com/en-us/library/windows/desktop/ee418730.aspx).
+
+Moving from the legacy D3DX9/D3DX10 D3DXMath is covered in [MSDN: Working with D3DXMath](https://msdn.microsoft.com/en-us/library/windows/desktop/ff729728.aspx).
+
+If writing client code that is intended to build with both DirectXMath 3.06+ (Windows 8.1 SDK / VS 2013) and DirectXMath 3.03 (Windows 8 XDK / VS 2012), the following adapter code can be used:
+
+    #include <DirectXMath.h>
+    namespace DirectX
+    {
+        #if (DIRECTX_MATH_VERSION < 305) && !defined(XM_CALLCONV)
+        #define XM_CALLCONV __fastcall
+        typedef const XMVECTOR& HXMVECTOR;
+        typedef const XMMATRIX& FXMMATRIX;
+        #endif
+    }
+
+# Calling convention
+
+Be sure to read the [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ee418728.aspx#Call_Conventions) details on the calling convention types which are designed to deal with the various architectures and vector calling conventions. The best way to ensure you have them correct is to attempt to build your code with x86, x64, and ARM.
+
 #Additional content
 
 [[Extensions]] - Advanced instruction set variants for DirectXMath  
