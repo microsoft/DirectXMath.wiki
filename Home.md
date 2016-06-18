@@ -12,6 +12,12 @@ For ARM, DirectXMath makes use of ARMv7 ARM-NEON intrinsics. All Windows on ARM 
 
 See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/09/11/directxmath-sse-sse2-and-arm-neon/) for full details.
 
+## Architecture switch
+
+If you build with ``/arch:AVX`` so that your binary requires Intel [Advanced Vector Extensions](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), DirectXMath 3.09 or later will make use of SSE3, SSE4.1, and AVX instructions.
+
+If you build with ``/arch:AVX2`` so that your binary requires Intel Advanced Vector Extensions 2, DirectXMath 3.09 or later will make use of SSE3, SSE4.1, AVX, and F16C instructions. The compiler should make use of ``FMA3`` as appropriate.
+
 # Windows XP
 The DirectXMath library is all inline and uses only Visual C++ intrinsics. Therefore, it is compatible with all version of Windows supported by Visual C++. There's no standard configuration that will put DirectXMath in the include path when using the ``v1x0_xp`` Platform Toolset, but you can add it manually. Keep in mind there are a number of other differences when doing DirectX development for Windows XP support. See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/11/26/visual-studio-2012-update-1/).
 
