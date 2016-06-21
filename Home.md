@@ -70,8 +70,8 @@ See the _DirectX Tool Kit_'s [SimpleMath](https://github.com/Microsoft/DirectXTK
 
 # Credits
 
-The xboxmath library was originated by Matt Bronder with contributions from schanbai, and davidhef and for the Xbox 360.
+The xboxmath library was originated by Matt Bronder with contributions from schanbai, and davidhef for the Xbox 360.
 
-The xnamath library for the DirectX SDK and Xbox One 360 was the work of Chuck Walbourn and Becky Heineman based on xboxmath, with contributions from Jeremy Gup, Dan Haffner, Matt Lee, Casey Meekhof, Rich Sauer, Jason Strayer, and Xiaoyue Zheng.
+The xnamath library for the DirectX SDK and Xbox XDK was the work of Chuck Walbourn and Becky Heineman based on xboxmath, with contributions from Jeremy Gup, Dan Haffner, Matt Lee, Casey Meekhof, Rich Sauer, Jason Strayer, and Xiaoyue Zheng.
 
 The DirectXMath library for the Windows SDK and Xbox One XDK was the work of Chuck Walbourn based on xnamath, with contributions from Matt Lee, Aaron Rodriguez Hernandez, Rich Sauer, and Jason Strayer.
