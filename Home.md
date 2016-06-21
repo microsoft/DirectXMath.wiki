@@ -74,7 +74,7 @@ The xboxmath library was originated by Matt Bronder with contributions from scha
 
 The xnamath library for the DirectX SDK and Xbox XDK was the work of Chuck Walbourn and Becky Heineman based on xboxmath, with contributions from Jeremy Gup, Dan Haffner, Matt Lee, Casey Meekhof, Rich Sauer, Jason Strayer, and Xiaoyue Zheng.
 
-The DirectXMath library for the Windows SDK and Xbox One XDK was the work of Chuck Walbourn based on xnamath, with contributions from Darren Anderson, Matt Lee, Aaron Rodriguez Hernandez, Reza Nourai, Rich Sauer, and Jason Strayer.
+The DirectXMath library for the Windows SDK and Xbox One XDK was the work of Chuck Walbourn based on xnamath, with contributions from Darren Anderson, Matt Lee, Aaron Rodriguez Hernandez, Yuichi Ito, Reza Nourai, Rich Sauer, and Jason Strayer.
 
 Thanks to Dave Eberly for his contributions particularly in improving the transcendental functions.
 
