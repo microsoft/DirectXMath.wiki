@@ -76,4 +76,7 @@ The xnamath library for the DirectX SDK and Xbox XDK was the work of Chuck Walbo
 
 The DirectXMath library for the Windows SDK and Xbox One XDK was the work of Chuck Walbourn based on xnamath, with contributions from Darren Anderson, Matt Lee, Aaron Rodriguez Hernandez, Reza Nourai, Rich Sauer, and Jason Strayer.
 
+Thanks to Dave Eberly for his contributions particularly in improving the transcendental functions.
+
 Special thanks to Andy Glaister and Shawn Hargreaves for their on-going support and sponsorship.
+
