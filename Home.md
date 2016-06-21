@@ -78,5 +78,7 @@ The DirectXMath library for the Windows SDK and Xbox One XDK was the work of Chu
 
 Thanks to Dave Eberly for his contributions particularly in improving the transcendental functions.
 
+Thanks to Bruce Dawson for his help with the rounding functions.
+
 Special thanks to Andy Glaister and Shawn Hargreaves for their on-going support and sponsorship.
 
