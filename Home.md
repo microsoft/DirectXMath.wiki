@@ -1,3 +1,5 @@
+http://go.microsoft.com/fwlink/?LinkID=615560
+
 ![DirectX Logo](https://github.com/Microsoft/DirectXMath/wiki/X_jpg.jpg)DirectXMath is an all inline SIMD C++ linear algebra library for use in games and graphics apps.
 
 See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/03/26/introducing-directxmath/).
