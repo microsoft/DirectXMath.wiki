@@ -13,3 +13,5 @@ Fast Fourier Transform with eight samples.
 
 # Remarks
 All buffer parameters must be 16-byte aligned. Audio data must be 32-bit float mono.
+
+This performs a [split-radix FFT](https://en.wikipedia.org/wiki/Split-radix_FFT_algorithm), radix 4 and 2.
