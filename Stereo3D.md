@@ -4,7 +4,7 @@
 
 This function filled out a default ``STEREO_PARAMETERS`` which you could then modify before passing on to the other functions.
 
-    void StereoCreateDefaultParameters(STEREO_PARAMETERS& pStereoParameters);
+    void StereoCreateDefaultParameters(STEREO_PARAMETERS& stereoParameters);
 
 These functions compute the stereo projection matrices. You'd call it twice, once for ``STEREO_CHANNEL_LEFT`` and once for ``STEREO_CHANNEL_RIGHT`` to get two matrices. If you pass ``nullptr`` for the ``pStereoParameters`` parameter, you get the values obtained from ``StereoCreateDefaultParameters``.
 
