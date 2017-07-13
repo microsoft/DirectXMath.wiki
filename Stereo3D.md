@@ -16,4 +16,4 @@ These functions compute the stereo projection matrices. You'd call it twice, onc
 
 # Remarks
 
-A simplified version of this header was shipped in the Windows 8 [Direct3D stereoscopic 3D sample](https://code.msdn.microsoft.com/Direct3D-111-Simple-Stereo-9b2b61aa)
+A simplified version of this header was shipped in the Windows 8.1 Store app [Direct3D stereoscopic 3D](https://code.msdn.microsoft.com/Direct3D-111-Simple-Stereo-9b2b61aa) sample.
