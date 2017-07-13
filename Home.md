@@ -67,7 +67,7 @@ The DirectXMath library make use of two commonly implemented extensions to Stand
 
 [[Extensions]] - Advanced instruction set variants for DirectXMath  
 [[SHMath]] - Spherical Harmonics math  
-[[XDSP]] - Digital Signal Processing helper functions
+[[XDSP]] - Digital Signal Processing helper functions  
 [[Stereo3D]] - Stereo 3D matrix helper functions
 
 [[Resources]]
