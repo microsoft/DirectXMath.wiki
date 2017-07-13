@@ -63,11 +63,12 @@ The DirectXMath library make use of two commonly implemented extensions to Stand
 
 > Because of these, DirectXMath is not compatible with Visual C++'s ``/Za`` switch which enforces ISO C89 / C++11.
 
-#Additional content
+# Additional content
 
 [[Extensions]] - Advanced instruction set variants for DirectXMath  
 [[SHMath]] - Spherical Harmonics math  
 [[XDSP]] - Digital Signal Processing helper functions
+[[Stereo3D]] - Stereo 3D matrix helper functions
 
 [[Resources]]
 
