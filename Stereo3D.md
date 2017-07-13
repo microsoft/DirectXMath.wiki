@@ -1,5 +1,7 @@
 ``Stereo3DMatrixHelper.h/.cpp`` contains a prototype set of functions for creating Stereo 3D projections. It was never fully validated or completed, but might be a useful starting point.
 
+# Functions
+
 This function filled out a default ``STEREO_PARAMETERS`` which you could then modify before passing on to the other functions.
 
     void StereoCreateDefaultParameters(_Out_ STEREO_PARAMETERS* pStereoParameters);
