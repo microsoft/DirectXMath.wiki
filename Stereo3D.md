@@ -1,4 +1,4 @@
-The ``Stereo3DMatrixHelper.h`` header contains a prototype set of functions for creating Stereo 3D projections. It was never fully validated or completed, but might be a useful starting point.
+``Stereo3DMatrixHelper.h/.cpp`` contains a prototype set of functions for creating Stereo 3D projections. It was never fully validated or completed, but might be a useful starting point.
 
 This function filled out a default ``STEREO_PARAMETERS`` which you could then modify before passing on to the other functions.
 
