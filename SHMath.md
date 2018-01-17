@@ -40,3 +40,7 @@ Evaluates a light that is a linear interpolant between two colors over the spher
 
 ## SHProjectCubeMap
 Projects a function represented in a cube map into spherical harmonics. Equivalent to the [D3DX11SHProjectCubeMap](https://msdn.microsoft.com/en-us/library/windows/desktop/ff476300.aspx) function. 
+
+> For DirectX 11, you must do ``#include <d3d11.h>`` before including ``#include <DirectXSH.h>``.
+
+> For DirectX 12, you must do ``#include <d3d12.h>`` before including ``#include <DirectXSH.h>``.
