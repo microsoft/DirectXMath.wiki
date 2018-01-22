@@ -46,9 +46,13 @@
 
 [A little love for XNAMath…](https://blogs.msdn.microsoft.com/chuckw/2010/01/28/a-little-love-for-xnamath/)
 
-# Shawn Hargreaves Blog
+# Shawn Hargreaves' Blog
 
 [SimpleMath – a simplified wrapper for DirectXMath](https://blogs.msdn.microsoft.com/shawnhar/2013/01/08/simplemath-a-simplified-wrapper-for-directxmath/)
+
+# Bruce Dawson's blog
+
+[Floating-point article tag](https://randomascii.wordpress.com/category/floating-point/)
 
 # Visual C++ Team Blog
 
