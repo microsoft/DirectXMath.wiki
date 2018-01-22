@@ -1,4 +1,4 @@
-#DirectX SDK and Games for Windows Blog
+# DirectX SDK and Games for Windows Blog
 
 [Introducing DirectXMath](https://blogs.msdn.microsoft.com/chuckw/2012/03/26/introducing-directxmath/)
 
@@ -11,6 +11,12 @@
 [DirectXMath 3.07](https://blogs.msdn.microsoft.com/chuckw/2015/04/29/directxmath-3-07/)
 
 [DirectXMath 3.08](https://blogs.msdn.microsoft.com/chuckw/2015/12/01/directxmath-3-08/)
+
+[DirectXMath 3.09](https://blogs.msdn.microsoft.com/chuckw/2016/08/02/directxmath-3-09/)
+
+[DirectXMath 3.10](https://blogs.msdn.microsoft.com/chuckw/2017/04/06/directxmath-3-10/)
+
+[DirectXMath 3.11](https://blogs.msdn.microsoft.com/chuckw/2017/06/28/directxmath-3-11/)
 
 ## Processors and instruction sets
 [DirectXMath: SSE, SSE2, and ARM-NEON](https://blogs.msdn.microsoft.com/chuckw/2012/09/11/directxmath-sse-sse2-and-arm-neon/)
