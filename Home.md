@@ -20,6 +20,8 @@ For ARM64, DirectXMath makes use of ARMv8 ARM-NEON intrinsics. ARM-NEON and VFPv
 
 See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/09/11/directxmath-sse-sse2-and-arm-neon/) for full details.
 
+> Using ``_XM_NO_INTRINSICS_`` results in only C/C++ codepaths which should work on any architecture, but the library is not optimized for this case.
+
 ## Architecture switch
 
 If you build with ``/arch:AVX`` so that your binary requires Intel [Advanced Vector Extensions](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), DirectXMath 3.09 or later will make use of SSE3, SSE4.1, and AVX instructions.
