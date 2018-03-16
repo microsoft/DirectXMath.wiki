@@ -14,7 +14,7 @@ The DirectXMath library is included in the Windows SDK starting with version 8.0
 # Instruction set
 For x86/x64, DirectXMath makes use of SSE/SSE2 intrinsics. All x64 native CPUs are required to support SSE and SSE2. Windows 8.0 (32-bit) or later will not install without SSE/SSE2 support.
 
-For ARM, DirectXMath makes use of ARMv7 ARM-NEON intrinsics and assumes VFPv3.  All Windows on ARM devices support ARM-NEON.
+For ARM, DirectXMath makes use of ARMv7 ARM-NEON intrinsics.  All Windows on ARM devices support ARM-NEON and VFPv3.
 
 For ARM64, DirectXMath makes use of ARMv8 ARM-NEON intrinsics. ARM-NEON and VFPv4 support is required for the ARM 64 architecture.
 
