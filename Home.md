@@ -5,7 +5,7 @@ http://go.microsoft.com/fwlink/?LinkID=615560
 See [this post](https://blogs.msdn.microsoft.com/chuckw/2012/03/26/introducing-directxmath/).
 
 # Documentation
-The DirectXMath library is documented on [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/hh437833.aspx).
+The DirectXMath library is documented [here](https://docs.microsoft.com/en-us/windows/desktop/dxmath/directxmath-portal).
 
 # Windows SDK
 
