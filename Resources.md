@@ -58,6 +58,10 @@
 
 [Introducing ‘Vector Calling Convention’](https://blogs.msdn.microsoft.com/vcblog/2013/07/11/introducing-vector-calling-convention/)
 
+# Conferences
+
+[CppCon 2018: Compute More in Less Time Using C++ Simd Wrapper Libraries](https://www.youtube.com/watch?v=8khWb-Bhhvs)
+
 # Further reading
 
 [What Every Programmer Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
