@@ -1,6 +1,6 @@
 This is an implementation of the original D3DXMath library [spherical harmonics](https://en.wikipedia.org/wiki/Spherical_harmonics) math functions using DirectXMath.
 
-See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2012/07/28/spherical-harmonics-math.aspx) for more information and details.
+See [this blog post](https://walbourn.github.io/spherical-harmonics-math/) for more information and details.
 
 # API
 All functions are in the C++ namespace ``DirectX``
