@@ -100,5 +100,6 @@ Thanks to Dave Eberly for his contributions particularly in improving the transc
 
 Thanks to Bruce Dawson for his help with the rounding functions.
 
-Special thanks to Andy Glaister and Shawn Hargreaves for their on-going support and sponsorship.
+Thanks to Andrew Farrier for the fixes to ``XMVerifyCPUSupport`` to properly support clang.
 
+Special thanks to Andy Glaister and Shawn Hargreaves for their on-going support and sponsorship.
