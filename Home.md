@@ -9,12 +9,12 @@ The DirectXMath library is documented [here](https://docs.microsoft.com/en-us/wi
 
 # Windows SDK
 
-The DirectXMath library is included in the Windows SDK starting with version 8.0. Therefore it is included with Visual C++ 2012, 2013, 2015, and 2017. For a full list versions, see [releases](https://github.com/Microsoft/DirectXMath/releases).
+The DirectXMath library is included in the Windows SDK starting with version 8.0. Therefore it is included with Visual C++ 2012, 2013, 2015, 2017, and 2019. For a full list versions, see [releases](https://github.com/Microsoft/DirectXMath/releases).
 
 # Instruction set
 For x86/x64, DirectXMath makes use of SSE/SSE2 intrinsics. All x64 native CPUs are required to support SSE and SSE2. Windows 8.0 (32-bit) or later will not install without SSE/SSE2 support.
 
-For ARM, DirectXMath makes use of ARMv7 ARM-NEON intrinsics.  All Windows on ARM devices support ARM-NEON and VFPv3.
+For ARM, DirectXMath makes use of ARMv7 ARM-NEON intrinsics. All Windows on ARM devices support ARM-NEON and VFPv3.
 
 For ARM64, DirectXMath makes use of ARMv8 ARM-NEON intrinsics. ARM-NEON and VFPv4 support is required for the ARM 64 architecture.
 
@@ -24,15 +24,16 @@ See [this post](https://walbourn.github.io/directxmath-sse-sse2-and-arm-neon/) f
 
 ## Architecture switch
 
-If you build with ``/arch:AVX`` so that your binary requires Intel [Advanced Vector Extensions](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), DirectXMath 3.09 or later will make use of SSE3, SSE4.1, and AVX instructions.
+If you build with ``/arch:AVX`` (``-mavx`` or ``-mf16c`` on clang/LLVM) such that your binary requires Intel [Advanced Vector Extensions](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), DirectXMath 3.09 or later will make use of SSE3, SSE4.1, and AVX instructions.
 
 > The primary benefit of building with ``/arch:AVX`` is the use of the [VEX prefix](https://en.wikipedia.org/wiki/VEX_prefix) in all generated SSE instructions.
 
-If you build with ``/arch:AVX2`` so that your binary requires Intel Advanced Vector Extensions 2, DirectXMath 3.09 or later will make use of SSE3, SSE4.1, AVX, and F16C instructions.
+If you build with ``/arch:AVX2`` (``-mavx2`` on clang/LLVM) such that your binary requires Intel Advanced Vector Extensions 2, DirectXMath 3.09 or later will make use of SSE3, SSE4.1, AVX, and F16C instructions.
 
 > The compiler should make use of ``FMA3`` as appropriate when building with ``/arch:AVX2`` even without explicit use of the ``_mm_f*add_ps`` intrinsic. In DirectXMath 3.10 or later, ``XMVerifyCPUSupport`` will check for AVX2 and FMA3 instruction support when building with ``/arch:AVX2``.
 
 # Windows XP
+
 The DirectXMath library is all inline and uses only Visual C++ intrinsics. Therefore, it is compatible with all version of Windows supported by Visual C++. There's no standard configuration that will put DirectXMath in the include path when using the ``v1x0_xp`` Platform Toolset, but you can add it manually or make use of the [NuGet](https://www.nuget.org/packages/directxmath) package. Keep in mind there are a number of other differences when doing DirectX development for Windows XP support. See [this post](https://walbourn.github.io/visual-studio-2012-update-1/).
 
 # Migrating code
@@ -60,7 +61,7 @@ namespace DirectX
 ```
 
 # Language extensions
-DirectXMath is written using standard Intel-style intrinsics, which should be portable to other compilers. The ARM codepaths use ARM-style intrinsics (earlier versions of the library used Visual C++ specific ``__n64`` and ``__n128``), so these should also be portable.
+DirectXMath is written using standard Intel-style intrinsics, which should be portable to other compilers. The ARM and ARM64 codepaths use ARM-style intrinsics (earlier versions of the library used Visual C++ specific ``__n64`` and ``__n128``), so these are also portable.
 
 The DirectXMath library make use of two commonly implemented extensions to Standard C++:
 
@@ -68,6 +69,12 @@ The DirectXMath library make use of two commonly implemented extensions to Stand
 * **#pragma once** rather than old-style #define based guards, but are [widely supported](https://en.m.wikipedia.org/wiki/Pragma_once)
 
 > Because of these, DirectXMath is not compatible with Visual C++'s ``/Za`` switch which enforces ISO C89 / C++11. It does work with ``/permissive-``.
+
+## Compiler support
+
+In addition to Microsoft Visual C++, the library has been compiled with the Intel C++ 18.0 compiler and clang/LLVM v7 to verify conformance.
+
+When building with clang/LLVM, the ``_XM_NO_XMVECTOR_OVERLOADS_`` control define is set because that compiler does not support creating operator overloads for the ``XMVECTOR`` type. You can choose to enable this preprocessor define explicitly to do the same thing with Visual C++ for improved portability.
 
 # Additional content
 
