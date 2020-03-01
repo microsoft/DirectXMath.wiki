@@ -80,7 +80,7 @@ The DirectXMath library make use of two commonly implemented extensions to Stand
 
 ## Compiler support
 
-In addition to Microsoft Visual C++, the library has been compiled with the Intel C++ 18.0 compiler and clang/LLVM v8 to verify conformance.
+In addition to Microsoft Visual C++, the library has been compiled with the Intel C++ 18.0 compiler and clang/LLVM v9 to verify conformance.
 
 When building with clang/LLVM, the ``_XM_NO_XMVECTOR_OVERLOADS_`` control define is set because that compiler does not support creating operator overloads for the ``XMVECTOR`` type. You can choose to enable this preprocessor define explicitly to do the same thing with Visual C++ for improved portability.
 
