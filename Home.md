@@ -1,6 +1,6 @@
 http://go.microsoft.com/fwlink/?LinkID=615560
 
-[![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/DirectXMath?style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases/latest) [![Nuget](https://img.shields.io/nuget/dt/directxmath?label=NuGet%20Downloads&style=for-the-badge)](https://www.nuget.org/packages/directxmath/)
+[![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/DirectXMath?style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases/latest) [![Nuget](https://img.shields.io/nuget/dt/directxmath?label=NuGet%20Downloads&style=for-the-badge)](https://www.nuget.org/packages/directxmath/) [![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/Microsoft/DirectXMath?color=a0a0a0&label=Prerelease&style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases)
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/DirectXMath?style=for-the-badge)
 ![Azure DevOps test suite build](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1160?label=BUILD%20%28TEST%20SUITE%29&style=for-the-badge)
