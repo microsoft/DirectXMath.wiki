@@ -112,4 +112,6 @@ Thanks to Bruce Dawson for his help with the rounding functions.
 
 Thanks to Andrew Farrier for the fixes to ``XMVerifyCPUSupport`` to properly support clang.
 
+Thanks to Scott Matloff for his help in getting the library updated to use Intel SVML for VS 2019.
+
 Special thanks to Andy Glaister and Shawn Hargreaves for their on-going support and sponsorship.
