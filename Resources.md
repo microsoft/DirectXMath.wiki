@@ -56,6 +56,10 @@
 
 [Floating-point article tag](https://randomascii.wordpress.com/category/floating-point/)
 
+# Bart Wronski's blog
+
+[Small float formats – R11G11B10F precision](https://bartwronski.com/2017/04/02/small-float-formats-r11g11b10f-precision/)
+
 # Visual C++ Team Blog
 
 [Introducing 'Vector Calling Convention'](https://devblogs.microsoft.com/cppblog/introducing-vector-calling-convention/)
