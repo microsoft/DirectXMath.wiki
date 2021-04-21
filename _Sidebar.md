@@ -27,3 +27,7 @@
 # Tools
 
 [Test Suite](https://github.com/walbourn/directxmathtest/wiki)
+
+# See also
+
+[DirectX Landing Page](https://devblogs.microsoft.com/directx/landing-page/)
