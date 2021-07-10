@@ -123,25 +123,18 @@ In Visual Studio 2019, the Intel&reg; Short Vector Library is now available as p
 For the x86/x64 platform, enabling the SVML makes the following DirectXMath functions into simple inline wrappers around the appropriate SVML function:
 
 <table border=1>
- <tr><td>XMVectorExp2</td><td>_mm_exp2_ps</td></tr>
- <tr><td>XMVectorExp10</td><td>_mm_exp10_ps</td></tr>
- <tr><td>XMVectorExpE</td><td>_mm_exp_ps</td></tr>
- <tr><td>XMVectorLog2</td><td>_mm_log2_ps</td></tr>
- <tr><td>XMVectorLog10</td><td>_mm_log10_ps</td></tr>
- <tr><td>XMVectorLogE</td><td>_mm_log_ps</td></tr>
- <tr><td>XMVectorPow</td><td>_mm_pow_ps</td></tr>
- <tr><td>XMVectorSin<br />XMVectorSinEst</td><td>_mm_sin_ps</td></tr>
- <tr><td>XMVectorCos<br />XMVectorCosEst</td><td>_mm_cos_ps</td></tr>
- <tr><td>XMVectorSinCos</td><td>_mm_sincos_ps</td></tr>
- <tr><td>XMVectorTan<br />XMVectorTanEst</td><td>_mm_tan_ps</td></tr>
- <tr><td>XMVectorSinH</td><td>_mm_sinh_ps</td></tr>
- <tr><td>XMVectorCosH</td><td>_mm_cosh_ps</td></tr>
- <tr><td>XMVectorTanH</td><td>_mm_tanh_ps</td></tr>
- <tr><td>XMVectorASin<br />XMVectorASinEst</td><td>_mm_asin_ps</td></tr>
- <tr><td>XMVectorACos<br />XMVectorACosEst</td><td>_mm_acos_ps</td></tr>
- <tr><td>XMVectorATan<br />XMVectorATanEst</td><td>_mm_atan_ps</td></tr>
- <tr><td>XMVectorATan2<br />XMVectorATan2Est</td><td>_mm_atan2_ps</td></tr>
+ <tr><td>XMVectorExp2</td><td>_mm_exp2_ps</td><td></td><td>XMVectorLog2</td><td>_mm_log2_ps</td></tr>
+ <tr><td>XMVectorExp10</td><td>_mm_exp10_ps</td><td></td><td>XMVectorLog10</td><td>_mm_log10_ps</td></tr>
+ <tr><td>XMVectorExpE</td><td>_mm_exp_ps</td><td></td><td>XMVectorLogE</td><td>_mm_log_ps</td></tr>
+ <tr><td>XMVectorPow</td><td>_mm_pow_ps</td></td><td><td>XMVectorSinCos</td><td>_mm_sincos_ps</td></tr>
+ <tr><td>XMVectorSin<br />XMVectorSinEst</td><td>_mm_sin_ps</td><td></td><td>XMVectorCos<br />XMVectorCosEst</td><td>_mm_cos_ps</td></tr>
+ <tr><td>XMVectorSinH</td><td>_mm_sinh_ps</td><td></td><td>XMVectorCosH</td><td>_mm_cosh_ps</td></tr>
+ <tr><td>XMVectorTan<br />XMVectorTanEst</td><td>_mm_tan_ps</td><td></td><td>XMVectorTanH</td><td>_mm_tanh_ps</td></tr>
+ <tr><td>XMVectorASin<br />XMVectorASinEst</td><td>_mm_asin_ps</td><td></td><td>XMVectorACos<br />XMVectorACosEst</td><td>_mm_acos_ps</td></tr>
+ <tr><td>XMVectorATan<br />XMVectorATanEst</td><td>_mm_atan_ps</td><td></td><td>XMVectorATan2<br />XMVectorATan2Est</td><td>_mm_atan2_ps</td></tr>
 </table>
+
+
 
 # Additional content
 
