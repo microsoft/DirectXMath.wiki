@@ -40,7 +40,7 @@ The DirectXMath library is included in the Windows SDK starting with version 8.0
 DirectXMath is also available on [NuGet](https://www.nuget.org/packages/directxmath).
 
 # vcpkg
-DirectXMath is available from [vcpkg](https://github.com/Microsoft/vcpkg).
+DirectXMath is available from [vcpkg](https://github.com/microsoft/vcpkg/tree/master/ports/directxmath).
 
 ```
 vcpkg install directxmath
