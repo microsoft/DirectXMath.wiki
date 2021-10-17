@@ -34,7 +34,7 @@ The DirectXMath library is documented on [Microsoft Docs](https://docs.microsoft
 
 # Windows SDK
 
-The DirectXMath library is included in the Windows SDK starting with version 8.0. Therefore it is included with Visual C++ 2012, 2013, 2015, 2017, and 2019. For a full list versions, see [releases](https://github.com/Microsoft/DirectXMath/releases).
+The DirectXMath library is included in the Windows SDK starting with version 8.0. Therefore it is included with Visual C++ 2012 and later. For a full list versions, see [releases](https://github.com/Microsoft/DirectXMath/releases).
 
 # NuGet
 DirectXMath is also available on [NuGet](https://www.nuget.org/packages/directxmath).
@@ -118,6 +118,16 @@ When building with clang/LLVM or other GNU C compilers, the ``_XM_NO_XMVECTOR_OV
 
 To build for non-Windows platforms, you need to provide a ``sal.h`` header in your include path. You can obtain an open source version from [GitHub](https://github.com/dotnet/corert/blob/master/src/Native/inc/unix/sal.h).
 
+With GCC, the SAL annotation preprocessor symbols can conflict with the GNU implementation of the Standard C++ Library. The workaround is to include the system headers before including DirectXMath:
+
+```
+#include <algorithm>
+#include <utility>
+
+#include <DirectXMath.h>
+```
+
+
 ## Intel Short Vector Math Library
 
 In Visual Studio 2019, the Intel&reg; Short Vector Library is [now available](https://devblogs.microsoft.com/cppblog/msvc-backend-updates-in-visual-studio-2019-preview-2/) as part of the Visual C++ runtime libraries. In DirectXMath 3.16 or later, I make use of this library to replace the minimax approximations of various transcendental and other math functions listed below. With the GitHub, NuGet, and VCPKG versions this is enabled automatically, but can be disabled by defining the preprocessor symbol `_XM_DISABLE_INTEL_SVML_`. With the Windows 11 SDK, developers must **opt-in** by defining the preprocessor symbol `_XM_SVML_INTRINSICS_`.
@@ -149,6 +159,8 @@ For the x86/x64 platform, enabling the SVML makes the following DirectXMath func
 
 # Related
 See the _DirectX Tool Kit_'s [SimpleMath](https://github.com/Microsoft/DirectXTK/wiki/SimpleMath) wrapper for DirectXMath.
+
+The ``XDSP.h`` header is included in the [XAudio2Redist](https://www.nuget.org/packages/Microsoft.XAudio2.Redist/) NuGet package.
 
 # Support
 
