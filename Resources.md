@@ -91,3 +91,5 @@ Ericson, "Real-Time Collision Detection", Morgan Kaufmann (2005)
 Glassner, "An Introduction to Ray Tracing", Morgan Kaufmann (1989)
 
 Schneider and Eberly, "Geometric Tools for Computer Graphics", Morgan Kaufmann (2003)
+
+Van Verth and Bishop, "Essential Mathematics for Games & Interactive Applications", Morgan Kaufmann (2004).
