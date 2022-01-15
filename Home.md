@@ -155,8 +155,6 @@ For the x86/x64 platform, enabling the SVML makes the following DirectXMath func
 [[XDSP]] - Digital Signal Processing helper functions  
 [[Stereo3D]] - Stereo 3D matrix helper functions
 
-[[Resources]]
-
 # Related
 See the _DirectX Tool Kit_'s [SimpleMath](https://github.com/Microsoft/DirectXTK/wiki/SimpleMath) wrapper for DirectXMath.
 
@@ -195,3 +193,7 @@ Thanks to Bruce Dawson for his help with the rounding functions.
 Thanks to Andrew Farrier for the fixes to ``XMVerifyCPUSupport`` to properly support clang.
 
 Thanks to Scott Matloff for his help in getting the library updated to use Intel SVML for VS 2019.
+
+# Further reading
+
+[[Resources]]
