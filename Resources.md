@@ -75,3 +75,11 @@
 # Further reading
 
 [What Every Programmer Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
+
+Akenine-Möller, Haines, and Hoffman, "Real-Time Rendering", AK Peters/CRC Press (2018)
+
+Ericson, "Real-Time Collision Detection", Morgan Kaufmann (2005)
+
+Glassner, "An Introduction to Ray Tracing", Morgan Kaufmann (1989)
+
+Schneider and Eberly, "Geometric Tools for Computer Graphics", Morgan Kaufmann (2003)
