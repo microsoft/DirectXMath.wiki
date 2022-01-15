@@ -65,7 +65,7 @@ For ARM, DirectXMath makes use of ARMv7 ARM-NEON intrinsics. All Windows on ARM 
 
 For ARM64, DirectXMath makes use of ARMv8 ARM-NEON intrinsics. ARM-NEON and VFPv4 support is required for the ARM 64 architecture.
 
-See [this post](https://walbourn.github.io/directxmath-sse-sse2-and-arm-neon/) for full details.
+See [this blog series](https://walbourn.github.io/directxmath-sse-sse2-and-arm-neon/) for full details.
 
 > Using ``_XM_NO_INTRINSICS_`` results in only C/C++ codepaths which should work on any architecture, but the library is not optimized for this case.
 
