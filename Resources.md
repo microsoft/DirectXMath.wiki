@@ -20,6 +20,10 @@
 
 [DirectXMath 3.13](https://walbourn.github.io/directxmath-3-13/)
 
+[DirectXMath 3.14](https://walbourn.github.io/directxmath-3.14/)
+
+[DirectXMath 3.16](https://walbourn.github.io/directxmath-3.16/)
+
 ## Processors and instruction sets
 [DirectXMath: SSE, SSE2, and ARM-NEON](https://walbourn.github.io/directxmath-sse-sse2-and-arm-neon/)
 
@@ -32,6 +36,10 @@
 [DirectXMath: F16C and FMA](https://walbourn.github.io/directxmath-f16c-and-fma/)
 
 [DirectXMath: AVX2](https://walbourn.github.io/directxmath-avx2/)
+
+[DirectXMath: ARM64](https://walbourn.github.io/directxmath-arm64/)
+
+[DirectXMath: AVX and AVX2 - A Coda](https://walbourn.github.io/directxmath-avx-and-avx2-coda/)
 
 ## DirectXMath-based helpers
 [Spherical Harmonics Math](https://walbourn.github.io/spherical-harmonics-math/)
