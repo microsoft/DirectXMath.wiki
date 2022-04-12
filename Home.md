@@ -47,7 +47,7 @@ DirectXMath is available from [vcpkg](https://github.com/microsoft/vcpkg/tree/ma
 vcpkg install directxmath
 ```
 
-> As an all inline header, there is no library. You still need to install it for each build triplet you use. ``arm``, ``arm64``, ``x86``, ``x64``, ``windows``, ``windows-static``, and ``uwp`` triplets are supported.
+> As an all inline header, there is no library. You still need to install it for each build triplet you use. ``arm``, ``arm64``, ``x86``, ``x64``, ``windows``, ``windows-static``, ``windows-static-md``, and ``uwp`` triplets are supported.
 
 For [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), use:
 
