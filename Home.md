@@ -4,7 +4,9 @@ http://go.microsoft.com/fwlink/?LinkID=615560
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/DirectXMath?style=for-the-badge) ![Lines of code](https://img.shields.io/tokei/lines/github/Microsoft/DirectXMath?style=for-the-badge) ![Code size](https://img.shields.io/github/languages/code-size/Microsoft/DirectXMath?style=for-the-badge)
 
-![Azure DevOps test suite Win32](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1160?label=BUILD%20%28Win32%29&style=for-the-badge)
+![Azure DevOps test suite VS 2019](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1160?label=BUILD%20%28VS%202019%29&style=for-the-badge)
+![Azure DevOps test suite VS 2022](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1998?label=BUILD%20%28VS%202022%29&style=for-the-badge)
+
 ![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1796?label=BUILD%20%28WSL%29&style=for-the-badge)
 ![Azure DevOps test suite CMake](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1668?label=BUILD%20%28CMake%29&style=for-the-badge)
 
