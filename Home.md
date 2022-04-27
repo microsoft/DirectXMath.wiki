@@ -31,7 +31,7 @@ using namespace DirectX;
 ```
 
 # Documentation
-The DirectXMath library is documented on [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/dxmath/directxmath-portal).
+The DirectXMath library is documented on [Microsoft Docs](https://docs.microsoft.com/windows/win32/dxmath/directxmath-portal).
 
 > You can file PRs directly against the Microsoft Docs via the *Edit* button. The table-of-contents, overviews, and class descriptions are hosted on GitHub [win32](https://github.com/MicrosoftDocs/win32/tree/docs/desktop-src/dxmath), while the function reference is hosted on GitHub [sdk-api](https://github.com/MicrosoftDocs/sdk-api/tree/docs/sdk-api-src/content/directxmath).
 
@@ -51,7 +51,7 @@ vcpkg install directxmath
 
 > As an all inline header, there is no library. You still need to install it for each build triplet you use. ``arm``, ``arm64``, ``x86``, ``x64``, ``windows``, ``windows-static``, ``windows-static-md``, and ``uwp`` triplets are supported.
 
-For [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), use:
+For [Windows Subsystem for Linux](https://docs.microsoft.com/windows/wsl/install-win10), use:
 
 ```
 ./vcpkg install directxmath:x64-linux
@@ -74,9 +74,9 @@ See [this blog series](https://walbourn.github.io/directxmath-sse-sse2-and-arm-n
 
 ## Architecture switch
 
-If you build with ``/arch:AVX`` (``-mavx`` or ``-mf16c`` on clang/LLVM) such that your binary requires Intel [Advanced Vector Extensions](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), DirectXMath 3.09 or later will make use of SSE3, SSE4.1, and AVX instructions.
+If you build with ``/arch:AVX`` (``-mavx`` or ``-mf16c`` on clang/LLVM) such that your binary requires Intel [Advanced Vector Extensions](https://wikipedia.org/wiki/Advanced_Vector_Extensions), DirectXMath 3.09 or later will make use of SSE3, SSE4.1, and AVX instructions.
 
-> The primary benefit of building with ``/arch:AVX`` is the use of the [VEX prefix](https://en.wikipedia.org/wiki/VEX_prefix) in all generated SSE instructions.
+> The primary benefit of building with ``/arch:AVX`` is the use of the [VEX prefix](https://wikipedia.org/wiki/VEX_prefix) in all generated SSE instructions.
 
 If you build with ``/arch:AVX2`` (``-mavx2`` on clang/LLVM) such that your binary requires Intel Advanced Vector Extensions 2, DirectXMath 3.09 or later will make use of SSE3, SSE4.1, AVX, and F16C instructions.
 
@@ -88,9 +88,9 @@ The DirectXMath library is all inline and uses only Visual C++ intrinsics. There
 
 # Migrating code
 
-Details on moving from XNAMath to DirectXMath are covered in [Code Migration from the XNA Math Library](https://docs.microsoft.com/en-us/windows/desktop/dxmath/pg-xnamath-migration).
+Details on moving from XNAMath to DirectXMath are covered in [Code Migration from the XNA Math Library](https://docs.microsoft.com/windows/win32/dxmath/pg-xnamath-migration).
 
-Moving from the legacy D3DX9/D3DX10 D3DXMath is covered in [Working with D3DXMath](https://docs.microsoft.com/en-us/windows/desktop/dxmath/pg-xnamath-migration-d3dx).
+Moving from the legacy D3DX9/D3DX10 D3DXMath is covered in [Working with D3DXMath](https://docs.microsoft.com/windows/win32/dxmath/pg-xnamath-migration-d3dx).
 
 # Math conventions
 
@@ -100,7 +100,7 @@ See [this blog post](https://seanmiddleditch.github.io/matrices-handedness-pre-a
 
 # Calling convention
 
-Be sure to read the [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/dxmath/pg-xnamath-internals#Call_Conventions) details on the calling convention types which are designed to deal with the various architectures and vector calling conventions. The best way to ensure you have them correct is to attempt to build your code with x86, x64, and ARM.
+Be sure to read the [Microsoft Docs](https://docs.microsoft.com/windows/win32/dxmath/pg-xnamath-internals#calling-conventions) details on the calling convention types which are designed to deal with the various architectures and vector calling conventions. The best way to ensure you have them correct is to attempt to build your code with x86, x64, and ARM.
 
 # Language extensions
 
@@ -108,7 +108,7 @@ DirectXMath is written using standard Intel-style intrinsics, which should be po
 
 The DirectXMath library make use of two commonly implemented extensions to Standard C++:
 
-* **anonymous structs**, which are widely supported and are part of the C11 standard. Note that the library also uses [anonymous unions](https://en.wikipedia.org/wiki/Union_type#Anonymous_union), but these are part of the C++ and C99 standard.
+* **anonymous structs**, which are widely supported and are part of the C11 standard. Note that the library also uses [anonymous unions](https://wikipedia.org/wiki/Union_type#Anonymous_union), but these are part of the C++ and C99 standard.
 * **#pragma once** rather than old-style #define based guards, but are [widely supported](https://en.m.wikipedia.org/wiki/Pragma_once)
 
 > Because of these, DirectXMath is not compatible with Visual C++'s ``/Za`` switch which enforces ISO C89 / C++11. It does work with ``/permissive-``.
