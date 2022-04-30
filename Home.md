@@ -121,6 +121,11 @@ When building with clang/LLVM or other GNU C compilers, the ``_XM_NO_XMVECTOR_OV
 
 To build for non-Windows platforms, you need to provide a ``sal.h`` header in your include path. You can obtain an open source version from [GitHub](https://github.com/dotnet/corert/blob/master/src/Native/inc/unix/sal.h).
 
+```
+cd DirectXMath/Inc
+wget https://raw.githubusercontent.com/dotnet/corert/master/src/Native/inc/unix/sal.h
+```
+
 With GCC, the SAL annotation preprocessor symbols can conflict with the GNU implementation of the Standard C++ Library. The workaround is to include the system headers before including DirectXMath:
 
 ```
