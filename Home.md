@@ -9,6 +9,7 @@ http://go.microsoft.com/fwlink/?LinkID=615560
 
 ![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1796?label=BUILD%20%28WSL%29&style=for-the-badge)
 ![Azure DevOps test suite CMake](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/1668?label=BUILD%20%28CMake%29&style=for-the-badge)
+![Azure DevOps test suite MinGW](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2016?label=BUILD%20%28MinGW%29&style=for-the-badge)
 
 ![DirectX Logo](https://github.com/Microsoft/DirectXMath/wiki/X_jpg.jpg)DirectXMath is an all inline SIMD C++ linear algebra library for use in games and graphics apps.
 
