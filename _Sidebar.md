@@ -16,7 +16,7 @@
 * Intel Classic Compiler
 * Intel oneAPI Compiler
 * GCC 9, 10, 11
-* MinGW 11
+* MinGW 11, 12
 
 # Related Projects
 
