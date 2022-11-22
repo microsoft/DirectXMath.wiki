@@ -12,11 +12,11 @@
 # For Development
 * Visual Studio 2022
 * Visual Studio 2019
-* clang/LLVM v12, v13, v14, v15
+* clang/LLVM v12 - v15
 * Intel Classic Compiler
 * Intel oneAPI Compiler
 * GCC 9, 10, 11
-* MinGW 11, 12
+* MinGW 12.2
 
 # Related Projects
 
