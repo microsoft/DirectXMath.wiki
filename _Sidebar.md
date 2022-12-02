@@ -15,7 +15,7 @@
 * clang/LLVM v12 - v15
 * Intel Classic Compiler
 * Intel oneAPI Compiler
-* GCC 9, 10, 11
+* GCC 9.4, 11.3
 * MinGW 12.2
 
 # Related Projects
