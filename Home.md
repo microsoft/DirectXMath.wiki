@@ -133,6 +133,7 @@ With GCC, the SAL annotation preprocessor symbols can conflict with the GNU impl
 
 ```
 #include <algorithm>
+#include <iterator>
 #include <utility>
 
 #include <DirectXMath.h>
