@@ -88,7 +88,7 @@ Ericson, "Real-Time Collision Detection", Morgan Kaufmann (2005)
 
 Glassner, "An Introduction to Ray Tracing", Morgan Kaufmann (1989)
 
-Goldberg, "[What Every Programmer Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)" (1991)
+Goldberg, "What Every Programmer Should Know About Floating-Point Arithmetic" [acm.org](https://dl.acm.org/doi/pdf/10.1145/103162.103163) or [oracle.com](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html) (1991)
 
 Schneider and Eberly, "Geometric Tools for Computer Graphics", Morgan Kaufmann (2003)
 
