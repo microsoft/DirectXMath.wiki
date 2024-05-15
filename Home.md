@@ -1,5 +1,7 @@
 http://go.microsoft.com/fwlink/?LinkID=615560
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/8942/badge)](https://www.bestpractices.dev/projects/8942)
+
 [![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/DirectXMath?style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases/latest) [![Nuget](https://img.shields.io/nuget/dt/directxmath?label=NuGet%20Downloads&style=for-the-badge)](https://www.nuget.org/packages/directxmath/) [![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/Microsoft/DirectXMath?color=a0a0a0&label=Prerelease&style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases)
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/DirectXMath?style=for-the-badge) ![Code size](https://img.shields.io/github/languages/code-size/Microsoft/DirectXMath?style=for-the-badge)
