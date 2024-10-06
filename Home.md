@@ -154,7 +154,7 @@ For the x86/x64 platform, enabling the SVML makes the following DirectXMath func
 
 # Additional content
 
-[[Implementation]] - Information on the DirectXMath coding style
+[[Implementation]] - Information on the DirectXMath coding style   
 [[Extensions]] - Advanced instruction set variants for DirectXMath  
 [[SHMath]] - Spherical Harmonics math  
 [[XDSP]] - Digital Signal Processing helper functions  
