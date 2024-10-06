@@ -74,7 +74,3 @@ Because of _heterogeneous vector aggregates_ a matrix which consists of 4 SIMD v
 * ``FXMMATRIX`` generally this is used if there are 0, 1, or 2 `XMVECTOR` parameters preceding the matrix.
 
 * ``CXMMATRIX`` is sued for all other matrix parameters which passes by 'const ref'.
-
-
-
-* ``FXMMATRIX`` is used 
