@@ -1,3 +1,5 @@
+Be sure to review [Microsoft Learn: Library Internals](https://learn.microsoft.com/windows/win32/dxmath/pg-xnamath-internals).
+
 # Compiler conformance
 
 For Visual C++, the projects make use of the default C++11/C++14 mode rather than ``/std:c++17`` mode. The library does not make use of newer C++17 language & library features such as ``string_view``, ``static_assert`` without a message, etc. although that may change in the future. The projects make use of ``/Wall``, ``/permissive-``, ``/Zc:__cplusplus``, and ``/analyze`` to ensure a high-level of C++ conformance.
@@ -31,8 +33,48 @@ Avoid using Windows "portability" types except when dealing directly with Win32 
 
 # Error reporting
 
-As a low-level math library, DirectXMath does not make use of C++ exception handling or ``HRESULT`` COM-style error values. Generally, parameter validation is limited to ``assert`` macros.
+As a low-level math library, DirectXMath does not make use of C++ exception handling or ``HRESULT`` COM-style error values. Generally, parameter validation is limited to ``assert`` macros. All functions should be annotated with ``noexcept``.
 
 # SAL annotation
 
 The DirectXMath library makes extensive use of SAL2 annotations (``_In_``, ``_Outptr_opt_``, etc.) which greatly improves the accuracy of the Visual C++ static code analysis (also known as PREFAST). The standard Windows headers ``#define`` them all to empty strings if not building with ``/analyze``, so they have no effect on code-generation.
+
+# Calling-conventions
+
+One of the more complicated aspects of DirectXMath's implementation is implementing the various calling-conventions optimally for SIMD which changes per architecture. This is detailed on [Microsoft Learn](https://learn.microsoft.com/windows/win32/dxmath/pg-xnamath-internals).
+
+## 128-bit SIMD
+
+```cpp
+XMVECTOR XM_CALLCONV XMVectorHermite(FXMVECTOR Position0, FXMVECTOR Tangent0, FXMVECTOR Position1, GXMVECTOR Tangent1, float t) noexcept;
+```
+
+* ``XMVECTOR`` is the standard 128-bit SIMD register type, and we return it by value.
+
+* ``XM_CALLCONV`` is set to `__vectorcall` where supported, `__fastcall` otherwise unless the target compiler doesn't support it.
+
+* ``FXMVECTOR`` is used for the first three SIMD parameters to support SIMD-passing behavior for ``_fastcall``.
+
+* ``GXMVECTOR`` is used for the fourth SIMD parameter to support `_vectorcall` and the ARM ABI passing of the first four SIMD registers.
+
+* ``HXMVECTOR`` is used for the fifth and six SIMD parameter to support `_vectorcall`.
+
+* ``CXMVECTOR`` is used for all remaining SIMD registers which passes by 'const ref'.
+
+In configurations where the platform doesn't support 6 SIMD registers, the types are equivalent to ``CXMMVECTOR``.
+
+## 4x4 Matrix
+
+```cpp
+XMVECTOR XM_CALLCONV XMVector3Project(FXMVECTOR V, float ViewportX, float ViewportY, float ViewportWidth, float ViewportHeight, float ViewportMinZ, float ViewportMaxZ, FXMMATRIX Projection, CXMMATRIX View, CXMMATRIX World) noexcept;
+```
+
+Because of _heterogeneous vector aggregates_ a matrix which consists of 4 SIMD values can be passed as if it were 4 individual SIMD values.
+
+* ``FXMMATRIX`` generally this is used if there are 0, 1, or 2 `XMVECTOR` parameters preceding the matrix.
+
+* ``CXMMATRIX`` is sued for all other matrix parameters which passes by 'const ref'.
+
+
+
+* ``FXMMATRIX`` is used 
