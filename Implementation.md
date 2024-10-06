@@ -74,3 +74,43 @@ Because of _heterogeneous vector aggregates_ a matrix which consists of 4 SIMD v
 * ``FXMMATRIX`` generally this is used if there are 0, 1, or 2 `XMVECTOR` parameters preceding the matrix.
 
 * ``CXMMATRIX`` is sued for all other matrix parameters which passes by 'const ref'.
+
+# Compiler directives
+
+DirectXMath makes use of many preprocessor defines to target many different instruction sets and architectures.
+
+A full table of defines can be found on [Microsoft Learn](https://learn.microsoft.com/windows/win32/dxmath/ovw-xnamath-reference-directives).
+
+```cpp
+inline XMVECTOR XM_CALLCONV XMVectorRound(FXMVECTOR V) noexcept
+{
+#if defined(_XM_NO_INTRINSICS_)
+
+    XMVECTORF32 Result = { { {
+            MathInternal::round_to_nearest(V.vector4_f32[0]),
+            MathInternal::round_to_nearest(V.vector4_f32[1]),
+            MathInternal::round_to_nearest(V.vector4_f32[2]),
+            MathInternal::round_to_nearest(V.vector4_f32[3])
+        } } };
+    return Result.v;
+
+#elif defined(_XM_ARM_NEON_INTRINSICS_)
+#if defined(_M_ARM64) || defined(_M_HYBRID_X86_ARM64) || defined(_M_ARM64EC) || __aarch64__
+
+    // ARM_NEON v8 implementation
+
+#else
+    // ARM-NEON v7 implementation
+#endif
+#elif defined(_XM_SSE4_INTRINSICS_)
+
+    // SSE 4.1 implementation
+
+#elif defined(_XM_SSE_INTRINSICS_)
+
+    // SSE/SSE2 implementation (the minimum required for x86/x64)
+
+#endif
+}
+```
+
