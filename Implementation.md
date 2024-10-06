@@ -116,3 +116,37 @@ inline XMVECTOR XM_CALLCONV XMVectorRound(FXMVECTOR V) noexcept
 }
 ```
 
+# Instruction Set Usage
+
+See this blog series for more details on how each is applied to DirectXMath:
+
+* [DirectXMath - SSE, SSE2, and ARM-NEON](https://walbourn.github.io/directxmath-sse-sse2-and-arm-neon/)
+* [DirectXMath - SSE3 and SSSE3](https://walbourn.github.io/directxmath-sse3-and-ssse3/)
+* [DirectXMath - SSE4.1 and SSE4.2](https://walbourn.github.io/directxmath-sse4-1-and-sse4-2/)
+* [DirectXMath - AVX](https://walbourn.github.io/directxmath-avx/)
+* [DirectXMath - F16C and FMA](https://walbourn.github.io/directxmath-f16c-and-fma/)
+* [DirectXMath - ARM64](https://walbourn.github.io/directxmath-arm64/)
+
+# Implementation macros
+
+* ``XM_ALIGNED_DATA`` is used to declare aligned data variables.
+
+* ``XM_ALIGNED_STRUCT`` is used to declare an aligned struct.
+
+## x86/x64
+
+* ``XM_STREAM_PS``, ``XM256_STREAM_PS``, and ``XM_SFENCE`` which are controlled by the `_XM_NO_MOVNT_` define.
+
+* `XM_PERMUTE_PS` is `_mm_permute_ps` when building for AVX and `_mm_shuffle_ps` when building for SSE/SSE2.
+
+* `XM_FMADD_PS` and `XM_FNMADD_PS` which are controlled by the use of FMA3 or not.
+
+* `XM_LOADU_SI16` is a fix-up for older versions of GNUC which were missing `_mm_loadu_si16`.
+
+## ARM/ARM64
+
+* `XM_PREFETCH` is `__prefetch` or `__builtin_prefetch` for ARM/ARM64.
+
+
+
+
