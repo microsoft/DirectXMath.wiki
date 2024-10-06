@@ -100,7 +100,9 @@ inline XMVECTOR XM_CALLCONV XMVectorRound(FXMVECTOR V) noexcept
     // ARM_NEON v8 implementation
 
 #else
+
     // ARM-NEON v7 implementation
+
 #endif
 #elif defined(_XM_SSE4_INTRINSICS_)
 
