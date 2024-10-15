@@ -9,6 +9,7 @@
 * Xbox Series X|S
 * Windows Subsystem for Linux
 
+# Architecture
 * x86
 * x64
 * ARM64
