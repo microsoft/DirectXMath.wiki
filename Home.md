@@ -123,7 +123,7 @@ wget https://raw.githubusercontent.com/dotnet/corert/master/src/Native/inc/unix/
 
 With GCC, the SAL annotation preprocessor symbols can conflict with the GNU implementation of the Standard C++ Library. The workaround is to include the system headers before including DirectXMath:
 
-```
+```cpp
 #include <algorithm>
 #include <iterator>
 #include <utility>
