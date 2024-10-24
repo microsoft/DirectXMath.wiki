@@ -126,6 +126,7 @@ With GCC, the SAL annotation preprocessor symbols can conflict with the GNU impl
 ```
 #include <algorithm>
 #include <iterator>
+#include <format> // C++20 header
 #include <utility>
 
 #include <DirectXMath.h>
