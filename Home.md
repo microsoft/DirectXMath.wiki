@@ -9,8 +9,8 @@ https://go.microsoft.com/fwlink/?LinkID=615560
 ![Azure DevOps test suite VS 2019](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2179?label=BUILD%20%28VS%202019%29&style=for-the-badge)
 ![Azure DevOps test suite VS 2022](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2180?label=BUILD%20%28VS%202022%29&style=for-the-badge)
 
-![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2183?label=BUILD%20%28WSL%20GCC%209%29&style=for-the-badge)
 ![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2184?label=BUILD%20%28WSL%20GCC%2011%29&style=for-the-badge)
+![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/3624?label=BUILD%20%28WSL%20GCC%213%29&style=for-the-badge)
 
 ![Azure DevOps test suite CMake](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2181?label=BUILD%20%28CMake%29&style=for-the-badge)
 ![Azure DevOps test suite CMake 2022](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2182?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
