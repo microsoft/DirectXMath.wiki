@@ -17,7 +17,7 @@
 * Visual Studio 2022
 * Visual Studio 2019 (16.11)
 * clang/LLVM v12 - v18
-* GCC 10.5, 11.4, 12.3
+* GCC 10.5, 11.4, 12.3, 13.3
 * MinGW 12.2, 13.2
 * Intel Classic Compiler
 * Intel oneAPI Compiler
