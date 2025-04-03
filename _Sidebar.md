@@ -21,6 +21,7 @@
 * MinGW 12.2, 13.2
 * Intel Classic Compiler
 * Intel oneAPI Compiler
+* CMake 3.20
 
 # Related Projects
 
