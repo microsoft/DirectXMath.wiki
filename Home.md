@@ -67,13 +67,13 @@ For [Windows Subsystem for Linux](https://docs.microsoft.com/windows/wsl/install
 ./vcpkg install directxmath:arm64-linux
 ```
 
-You can use VCPKG to XDSP.h as well using the `xdsp` feature:
+You can use VCPKG to install XDSP.h as well using the `xdsp` feature:
 
 ```
 vcpkg install directxmath[xdsp]
 ```
 
-You can use VCPKG to get Spherical Harmonics math as well using the `dx11` or `dx12` feature:
+You can use VCPKG to install Spherical Harmonics math using the `dx11` or `dx12` feature:
 
 ```
 vcpkg install directxmath[dx12]
