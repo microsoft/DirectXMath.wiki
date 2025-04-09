@@ -67,6 +67,18 @@ For [Windows Subsystem for Linux](https://docs.microsoft.com/windows/wsl/install
 ./vcpkg install directxmath:arm64-linux
 ```
 
+You can use VCPKG to XDSP.h as well using the `xdsp` feature:
+
+```
+vcpkg install directxmath[xdsp]
+```
+
+You can use VCPKG to get Spherical Harmonics math as well using the `dx11` or `dx12` feature:
+
+```
+vcpkg install directxmath[dx12]
+```
+
 # Instruction set
 For x86/x64, DirectXMath makes use of SSE/SSE2 intrinsics. All x64 native CPUs are required to support SSE and SSE2. Windows 8.0 (32-bit) or later will not install without SSE/SSE2 support.
 
