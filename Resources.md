@@ -58,7 +58,7 @@
 
 # Shawn Hargreaves' Blog
 
-[SimpleMath - a simplified wrapper for DirectXMath](http://www.shawnhargreaves.com/blog/simplemath-a-simplified-wrapper-for-directxmath.html)
+[SimpleMath - a simplified wrapper for DirectXMath](https://www.shawnhargreaves.com/blog/simplemath-a-simplified-wrapper-for-directxmath.html)
 
 # Bruce Dawson's blog
 
