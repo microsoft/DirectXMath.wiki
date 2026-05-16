@@ -19,6 +19,8 @@ https://go.microsoft.com/fwlink/?LinkID=615560
 ![Azure DevOps test suite CMake 2022](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2182?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
 ![Azure DevOps test suite MinGW](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2185?label=BUILD%20%28MinGW%29&style=for-the-badge)
 
+![GitHub Actions Workflow Super-Linter](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/lint.yml?style=for-the-badge&label=LINT)
+
 ![DirectX Logo](https://github.com/Microsoft/DirectXMath/wiki/X_jpg.jpg)DirectXMath is an all inline SIMD C++ linear algebra library for use in games and graphics apps.
 
 See [this post](https://aka.ms/Kjp2dz).
