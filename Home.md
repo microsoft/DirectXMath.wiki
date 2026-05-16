@@ -11,6 +11,7 @@ https://go.microsoft.com/fwlink/?LinkID=615560
 ![GitHub Actions test suite VS 2022/VS2026](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/test.yml?style=for-the-badge&label=BUILD%20(VS%202026))
 ![GitHub Actions native arm64 build](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/arm64.yml?style=for-the-badge&label=BUILD%20(ARM64))
 
+![GitHub Actions Workflow Ubuntu](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/wsl.yml?style=for-the-badge&label=WSL%20(GCC%2012%2F13%2F14%20CLANG%2016%2F17%2F18))
 ![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2184?label=BUILD%20%28WSL%20GCC%2011%29&style=for-the-badge)
 ![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/3624?label=BUILD%20%28WSL%20GCC%2013%29&style=for-the-badge)
 
