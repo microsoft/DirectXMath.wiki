@@ -2,24 +2,17 @@ https://go.microsoft.com/fwlink/?LinkID=615560
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/8942/badge)](https://www.bestpractices.dev/projects/8942)
 
-[![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/DirectXMath?style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases/latest) [![Nuget](https://img.shields.io/nuget/dt/directxmath?label=NuGet%20Downloads&style=for-the-badge)](https://www.nuget.org/packages/directxmath/) [![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/Microsoft/DirectXMath?color=a0a0a0&label=Prerelease&style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases)
+[![GitHub All Releases](https://img.shields.io/github/downloads/Microsoft/DirectXMath/total?style=for-the-badge) [![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/DirectXMath?style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases/latest) [![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/Microsoft/DirectXMath?color=a0a0a0&label=Prerelease&style=for-the-badge)](https://github.com/microsoft/DirectXMath/releases)
+
+[![Nuget](https://img.shields.io/nuget/dt/directxmath?label=NuGet&style=for-the-badge)](https://www.nuget.org/packages/directxmath/) ![Vcpkg Version](https://img.shields.io/vcpkg/v/directxmath?style=for-the-badge) 
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/DirectXMath?style=for-the-badge)
 ![Code size](https://img.shields.io/github/languages/code-size/Microsoft/DirectXMath?style=for-the-badge)
-![Vcpkg Version](https://img.shields.io/vcpkg/v/directxmath?style=for-the-badge)
 
-![Azure DevOps test suite VS 2019](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2179?label=BUILD%20%28VS%202019%29&style=for-the-badge)
-![Azure DevOps test suite VS 2022](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2180?label=BUILD%20%28VS%202022%29&style=for-the-badge)
-![GitHub Actions test suite VS 2022/VS2026](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/test.yml?style=for-the-badge&label=BUILD%20(VS%202026))
+![GitHub Actions test suite VS 2022/VS2026](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/test.yml?style=for-the-badge&label=BUILD%20(VS%202022/2026))
 ![GitHub Actions native arm64 build](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/arm64.yml?style=for-the-badge&label=BUILD%20(ARM64))
 
 ![GitHub Actions Workflow Ubuntu](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/wsl.yml?style=for-the-badge&label=WSL%20(GCC%2012%2F13%2F14%20CLANG%2016%2F17%2F18))
-![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2184?label=BUILD%20%28WSL%20GCC%2011%29&style=for-the-badge)
-![Azure DevOps test suite WSL](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/3624?label=BUILD%20%28WSL%20GCC%2013%29&style=for-the-badge)
-
-![Azure DevOps test suite CMake](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2181?label=BUILD%20%28CMake%29&style=for-the-badge)
-![Azure DevOps test suite CMake 2022](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2182?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
-![Azure DevOps test suite MinGW](https://img.shields.io/azure-devops/build/mscodehub/34502043-734f-4928-9e1c-06ef0dcbf905/2185?label=BUILD%20%28MinGW%29&style=for-the-badge)
 
 ![GitHub Actions Workflow Super-Linter](https://img.shields.io/github/actions/workflow/status/Microsoft/DirectXMath/lint.yml?style=for-the-badge&label=LINT)
 
